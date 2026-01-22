@@ -1,0 +1,5 @@
+{
+  "name": "Pro Volume Calculator",
+  "description": "A high-performance volume calculator that allows users to input multiple dimensions in cm and instantly calculates total volume in cubic meters. Features batch editing and smart load analysis using Gemini AI.",
+  "requestFramePermissions": []
+}
